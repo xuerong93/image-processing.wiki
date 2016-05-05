@@ -1,0 +1,2 @@
+Welcome to the image-processing wiki!
+* Designed and implemented a 3D rigid ASFM(Affine Structure from Motion) image reconstruction/recovery algorithm to recover a 3D model of an object from multiple views.
